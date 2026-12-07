@@ -1,0 +1,12 @@
+# Local database credentials
+/config/database.php
+
+# User-uploaded content and private data
+/assets/uploads/profile-pictures/*
+!/assets/uploads/profile-pictures/.htaccess
+
+# Local/editor/OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

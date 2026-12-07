@@ -1,0 +1,15 @@
+PUBLIC REPOSITORY CLEANUP NOTES
+
+This copy was prepared for a public GitHub repository.
+- Removed config/database.php because it contained live hosting database credentials.
+- Added config/database.example.php with placeholders for local setup.
+- Removed SQL INSERT seed records to avoid publishing donor-like personal details and default demo account credentials.
+- Removed uploaded donor profile photographs.
+- Added .gitignore rules to prevent accidentally committing local credentials and uploaded profile pictures.
+
+IMPORTANT:
+1. Change the InfinityFree database password because it was present in the original ZIP.
+2. Update the live site's config/database.php with the new password.
+3. Do not upload the original ZIP or original config/database.php to GitHub.
+4. This is a source-code copy for public portfolio use; the live site and its database have not been changed.
+5. The SQL file now contains table definitions only. You will need to create an administrator account securely in a local test database before testing the admin login.
